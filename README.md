@@ -6,7 +6,7 @@ I'm swkima, an undergraduate student working as an engineer.
 
 - _Affiliation_: Tokyo University of Science, Faculty of Engineering
 - _Department_: Information and Computer Technology
-- _Currently_: Engineer and PM at [EpicAI](https://epicai.co.jp/).
+- _Previously_: Engineer and PM at [EpicAI](https://epicai.co.jp/).
 - _Spoken Languages_: Japanese (Native), English (Intermediate)
 
 ### 🗒 Articles
